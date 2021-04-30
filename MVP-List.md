@@ -24,7 +24,7 @@ Levernote is a clone of Evernote. By leveraging the power of note-taking, you ca
 * Add images
 ## 7. Production README (0.5 Days)
 
-#Bonus Features
+# Bonus Features
 ## Search
 * Search notes by text instead of simply looking through tags or notebooks
 ## Note Templates
