@@ -8,6 +8,9 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+* Users have many notes
+* Users have many notebooks
+
 ## notes
 
 | column name | data type | validations |
@@ -15,9 +18,15 @@
 | id | integer  | not null, primary key |
 | title | string | not null |
 | body | text | |
+| notebook_id | integer | foreign key|
+| author_id | integer | not null, index, foreign key|
 | password_digest  | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+* notes belong to an author
+* notes belong to a notebook
+* notes have many tags
 
 ## notebook
 
@@ -25,8 +34,23 @@
 |---|---|---|
 | id | integer  | not null, primary key |
 | name | string | not null |
-
 | author_id | integer | not null, index, foreign key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+* notebooks belong to an author
+* notebooks have many notes
+
+## tags
+
+|column name | data type | validations |
+|---|---|---|
+| id | integer  | not null, primary key |
+| name | string | not null |
+| author_id | integer | not null, index, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* tags belong to an author
+* tags have many notes
 
