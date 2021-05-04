@@ -23,7 +23,7 @@ Levernote is a clone of Evernote. By leveraging the power of note-taking, you ca
 * Create, rename, and delete tags
 * Add and remove tags from notes
 * Browse all tags
-## 6. Text Editor (2 Days)
+## 6. Rich Text Editor (2 Days)
 * Edit notes with a rich text editor
 * Change font
 * Add images
