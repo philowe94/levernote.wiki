@@ -1,4 +1,4 @@
-users
+## users
 
 | column name | data type | validations |
 |---|---|---|
@@ -8,7 +8,7 @@ users
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-notes
+## notes
 
 | column name | data type | validations |
 |---|---|---|
@@ -19,7 +19,7 @@ notes
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-notebook
+## notebook
 
 |column name | data type | validations |
 |---|---|---|
