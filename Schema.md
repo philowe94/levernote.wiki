@@ -20,7 +20,6 @@
 | body | text | |
 | notebook_id | integer | foreign key|
 | author_id | integer | not null, index, foreign key|
-| password_digest  | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
