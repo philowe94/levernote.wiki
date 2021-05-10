@@ -25,18 +25,15 @@
 ## notebooks
 
 * `GET /api/notebooks` gets all of the current users notebooks
-* `GET /api/notebooks/:notebookId` gets a specific current user's notebook
-* `GET /api/notebooks/:notebookId/notes` gets all the notes inside the notebook
-* `POST /api/notebooks` adds a notebook to the current users notebooks
+* `GET /api/notebooks/:notebookId` gets a specific current user's notebook (along with its associated notes)
+* `POST /api/notebooks` creates a notebook
 * `PATCH /api/notebooks/:notebookId` edits a current users notebook
 * `DELETE /api/notebooks/:notebookId` deletes a current users notebook
 
 ## tags
 
 
-* `GET /api/tags` gets all of the current users notes
-* `GET /api/tags/:tagId` gets a specific current user's tag
-* `GET /api/tags/:tagId/notes` gets all the notes with the given tag
-* `POST /api/tags` adds a tagto the current users tag
+* `GET /api/tags` gets all of the current users tags
+* `POST /api/tags` creates a tag
 * `PATCH /api/tags/:noteId` edits a current users tag
 * `DELETE /api/tags/:noteId` deletes a current users tag
