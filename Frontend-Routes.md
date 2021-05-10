@@ -18,23 +18,28 @@
 
 ## If logged in:
 * /notes
-  * NotesIndex
+  * NotesIndexContainer
+    * NotesIndex
 * /notes/:noteId
-  * NotesIndex
-  * NoteEditor
+  * NotesContainer
+    * NotesIndex
+  * NotesEditorContainer
+    * NoteEditor
 * /notebooks/
-  * NotebooksList
+  * NotebooksIndexContainer
+    * NotebooksIndex
 * /notebooks/:notebookId
-  * NotebooksIndex(Listing only notes that are part of the notebook)
-  * NoteEditor
+  * NotesContainer
+    * NotesIndex(Listing only notes that are part of the notebook)
+  * NotesEditorContainer
+    * NoteEditor
 * /tags
   * TagsIndex
 * /tags/:tagId
-  * NotesList (Listing only notes that are tagged by the tag with :tagId)
-  * NoteEditor
+  * NotesContainer
+    * NotesIndex (Listing only notes that are tagged by the tag with :tagId)
+  * NotesEditorContainer
+    * NoteEditor
 
-# Modals
 
-* Sign Up
-* Register
 
